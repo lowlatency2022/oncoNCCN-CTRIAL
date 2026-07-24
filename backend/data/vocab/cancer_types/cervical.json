@@ -1,0 +1,4 @@
+{
+  "histology": ["squamous_cell_carcinoma", "adenocarcinoma", "adenosquamous_carcinoma", "small_cell_carcinoma"],
+  "biomarkers": ["PD-L1", "HPV", "MSI-H/dMMR"]
+}

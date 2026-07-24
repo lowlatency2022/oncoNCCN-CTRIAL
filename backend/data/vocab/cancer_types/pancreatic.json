@@ -1,0 +1,4 @@
+{
+  "histology": ["ductal_adenocarcinoma", "adenosquamous_carcinoma", "acinar_cell_carcinoma", "neuroendocrine_tumor"],
+  "biomarkers": ["BRCA1/2", "KRAS", "CA_19-9", "MSI-H/dMMR", "NTRK"]
+}

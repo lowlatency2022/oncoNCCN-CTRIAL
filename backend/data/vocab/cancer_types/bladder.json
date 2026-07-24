@@ -1,0 +1,4 @@
+{
+  "histology": ["urothelial_carcinoma", "squamous_cell_carcinoma", "adenocarcinoma", "small_cell_carcinoma"],
+  "biomarkers": ["FGFR3", "PD-L1", "HER2", "MSI-H/dMMR"]
+}

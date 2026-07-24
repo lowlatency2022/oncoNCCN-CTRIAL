@@ -1,0 +1,4 @@
+{
+  "histology": ["high_grade_serous", "low_grade_serous", "endometrioid", "clear_cell", "mucinous"],
+  "biomarkers": ["BRCA1/2", "HRD", "CA-125", "MSI-H/dMMR"]
+}

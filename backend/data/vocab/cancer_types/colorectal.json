@@ -1,0 +1,4 @@
+{
+  "histology": ["adenocarcinoma", "mucinous_adenocarcinoma", "signet_ring_cell_carcinoma", "neuroendocrine_carcinoma"],
+  "biomarkers": ["KRAS", "NRAS", "BRAF", "MSI-H", "HER2"]
+}

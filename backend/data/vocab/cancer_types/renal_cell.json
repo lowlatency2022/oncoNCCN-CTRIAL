@@ -1,0 +1,4 @@
+{
+  "histology": ["clear_cell_rcc", "papillary_rcc", "chromophobe_rcc", "granular_cell_rcc", "collecting_duct_rcc", "transitional_cell_carcinoma_renal_pelvis"],
+  "biomarkers": ["PD-L1", "VHL"]
+}

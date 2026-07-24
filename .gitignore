@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+.pytest_cache/
+
+# Backend runtime data (generated, not source)
+backend/data/chroma_db/
+backend/data/audit_log/
+!backend/data/chroma_db/.gitkeep
+!backend/data/audit_log/.gitkeep
+
+# Backend tests (kept locally, not pushed)
+backend/tests/
+
+# Env
+.env
+backend/.env
+
+# Node / frontend (covers frontend/, frontend-clinician/, frontend-patient/)
+node_modules/
+dist/
+.vite/
+*.tsbuildinfo
+
+# Docs (kept locally, not pushed)
+README.md
+
+# Editor/OS
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

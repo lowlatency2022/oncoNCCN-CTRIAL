@@ -1,0 +1,4 @@
+{
+  "histology": ["endometrioid_adenocarcinoma", "serous_carcinoma", "clear_cell_carcinoma", "carcinosarcoma", "mucinous_carcinoma", "undifferentiated_carcinoma"],
+  "biomarkers": ["MSI-H/dMMR", "HER2", "PD-L1", "POLE", "ER", "PR"]
+}

@@ -1,0 +1,4 @@
+{
+  "histology": ["adenocarcinoma", "squamous_cell_carcinoma", "large_cell_carcinoma"],
+  "biomarkers": ["EGFR", "ALK", "ROS1", "BRAF", "KRAS", "MET", "RET", "NTRK", "PD-L1"]
+}

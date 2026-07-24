@@ -1,0 +1,4 @@
+{
+  "histology": ["acinar_adenocarcinoma", "ductal_adenocarcinoma", "mucinous_adenocarcinoma", "small_cell_neuroendocrine_carcinoma"],
+  "biomarkers": ["PSA", "BRCA1/2", "PTEN", "AR-V7", "MSI-H/dMMR"]
+}

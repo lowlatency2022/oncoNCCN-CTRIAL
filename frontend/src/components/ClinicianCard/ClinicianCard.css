@@ -1,0 +1,64 @@
+.clinician-card {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.card-section {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem 1.2rem;
+  background: var(--surface);
+}
+
+.card-section h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+  color: var(--text-primary);
+}
+
+.card-section p {
+  margin: 0;
+  line-height: 1.5;
+  color: var(--text-primary);
+}
+
+.card-section.not-grounded {
+  background: var(--surface-muted);
+}
+
+.card-section.not-grounded p {
+  color: var(--text-secondary);
+  font-style: italic;
+}
+
+.citations {
+  margin-top: 0.6rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+.citation-badge {
+  font-size: 0.75rem;
+  background: var(--accent-primary-muted);
+  color: var(--accent-primary);
+  border-radius: 999px;
+  padding: 0.15rem 0.6rem;
+}
+
+.guardrail-banner {
+  border: 1px solid var(--accent-warning);
+  background: var(--accent-warning-muted);
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  font-size: 0.85rem;
+  color: var(--text-primary);
+}
+
+.grounding-footer {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  border-top: 1px solid var(--border);
+  padding-top: 0.8rem;
+}

@@ -1,0 +1,14 @@
+{
+  "permissions": {
+    "allow": [
+      "WebFetch(domain:www.cancer.gov)",
+      "WebSearch",
+      "Bash(npm run *)",
+      "Bash(python -c ' *)",
+      "Bash(./.venv/Scripts/python.exe scripts/ingest_corpus.py)",
+      "Bash(./.venv/Scripts/python.exe scripts/ingest_nccn_patient_pdfs.py)",
+      "Bash(./.venv/Scripts/python.exe scripts/ingest_icmr_india_pdf.py)",
+      "Bash(python \"C:\\\\Users\\\\reeti\\\\AppData\\\\Local\\\\Temp\\\\claude\\\\c--Users-reeti-OneDrive-Desktop-NCCN-Agent\\\\788502ae-d08b-43c9-b9c4-cd4ea2f09212\\\\scratchpad\\\\gen_melanoma.py\")"
+    ]
+  }
+}

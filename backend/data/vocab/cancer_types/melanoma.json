@@ -1,0 +1,4 @@
+{
+  "histology": ["superficial_spreading", "nodular", "lentigo_maligna", "acral_lentiginous", "mucosal"],
+  "biomarkers": ["BRAF", "NRAS", "KIT", "PD-L1"]
+}

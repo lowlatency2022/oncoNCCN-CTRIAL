@@ -1,0 +1,46 @@
+.patient-explanation {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.disclaimer-banner {
+  border: 1px solid var(--accent-primary);
+  background: var(--accent-primary-muted);
+  border-radius: 8px;
+  padding: 0.8rem 1rem;
+  font-size: 0.85rem;
+  color: var(--text-primary);
+}
+
+.completeness-note {
+  border: 1px solid var(--accent-warning);
+  background: var(--accent-warning-muted);
+  border-radius: 8px;
+  padding: 0.7rem 1rem;
+  font-size: 0.85rem;
+  color: var(--text-primary);
+}
+
+.explanation-block {
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem 1.2rem;
+  background: var(--surface);
+}
+
+.explanation-block h3 {
+  margin: 0 0 0.5rem;
+  font-size: 1rem;
+}
+
+.explanation-block p {
+  margin: 0 0 0.5rem;
+  line-height: 1.6;
+}
+
+.explanation-block ul {
+  margin: 0;
+  padding-left: 1.2rem;
+  line-height: 1.6;
+}

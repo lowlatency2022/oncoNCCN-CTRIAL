@@ -1,0 +1,4 @@
+{
+  "histology": ["invasive_ductal_carcinoma", "invasive_lobular_carcinoma", "ductal_carcinoma_in_situ", "inflammatory"],
+  "biomarkers": ["ER", "PR", "HER2", "Ki-67"]
+}
